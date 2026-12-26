@@ -1,0 +1,6 @@
+{
+  "name": "My Financial Vault",
+  "description": "Offline-first bilingual (Hindi & English) encrypted personal portfolio snapshot and family handover ledger with PIN/biometric lock, masked references, and printable handover sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
